@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="az">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DEMO Xəbər – Satira/Nümunə</title>
+  <style>
+    :root{
+      --bg:#f5f6f8; --ink:#111827; --muted:#6b7280;
+      --brand:#b91c1c; --card:#ffffff; --line:#e5e7eb;
+      --warn:#f59e0b; --ok:#16a34a;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);}
+    header{background:linear-gradient(90deg,#111827,#1f2937);color:white;padding:16px 0;}
+    .wrap{max-width:980px;margin:0 auto;padding:0 16px;}
+    .topbar{display:flex;align-items:center;gap:12px;justify-content:space-between;}
+    .logo{font-weight:800;letter-spacing:.5px}
+    .logo span{color:#fca5a5}
+    nav a{color:#cbd5e1;text-decoration:none;margin-left:14px;font-size:14px}
+    nav a:hover{color:white}
+    .banner{
+      margin:14px 0 0; padding:10px 12px; border:2px dashed #fecaca;
+      background:#7f1d1d; color:#fff; border-radius:10px; font-weight:700;
+      display:flex; align-items:center; justify-content:space-between; gap:12px;
+    }
+    .banner small{font-weight:500;opacity:.9}
+    main{padding:18px 0 40px;}
+    .grid{display:grid;grid-template-columns: 1.6fr .7fr;gap:16px;}
+    @media (max-width:900px){.grid{grid-template-columns:1fr}}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,.05)}
+    .pad{padding:16px}
+    .kicker{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+    .tag{font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted);background:#fafafa}
+    .tag.warn{border-color:#fde68a;background:#fffbeb;color:#92400e}
+    h1{margin:10px 0 8px;font-size:28px;line-height:1.15}
+    .meta{color:var(--muted);font-size:13px;margin-bottom:14px}
+    .lead{font-size:16px;line-height:1.55;color:#111827}
+    .note{
+      margin:14px 0; padding:12px 12px; border-left:6px solid var(--warn);
+      background:#fffbeb; border-radius:10px; color:#92400e
+    }
+    .note strong{color:#7c2d12}
+    .fakebox{
+      margin:14px 0; padding:14px; border:2px solid #fecaca; background:#fff1f2;
+      border-radius:12px;
+    }
+    .fakebox h2{margin:0 0 8px;font-size:16px;color:#9f1239}
+    .fakebox p{margin:0;color:#9f1239;line-height:1.5}
+    .bullets{margin:10px 0 0;padding-left:18px}
+    .bullets li{margin:6px 0}
+    aside .card{position:sticky;top:12px}
+    .side-title{font-weight:800;margin:0 0 10px}
+    .callout{
+      border:1px solid var(--line); border-radius:12px; padding:12px; background:#fafafa;
+      margin-bottom:10px;
+    }
+    .btn{
+      display:inline-block;background:var(--brand);color:white;text-decoration:none;
+      padding:10px 12px;border-radius:12px;font-weight:700;font-size:14px;
+    }
+    .btn.secondary{background:#111827}
+    footer{border-top:1px solid var(--line);padding:18px 0;color:var(--muted);font-size:13px}
+    .fineprint{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="logo">XƏBƏR <span>DEMO</span></div>
+      <nav aria-label="menyu">
+        <a href="#">Siyasət</a>
+        <a href="#">Cəmiyyət</a>
+        <a href="#">Texnologiya</a>
+        <a href="#">Region</a>
+        <a href="#">Kriminal</a>
+      </nav>
+    </div>
+
+    <div class="banner">
+      <div>⚠️ SATİRA / FİKSİYA / NÜMUNƏ SƏHİFƏ</div>
+      <small>Bu səhifə real xəbər deyil, media savadlılığı üçün dizayn nümunəsidir.</small>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="grid">
+
+      <!-- ARTICLE -->
+      <article class="card">
+        <div class="pad">
+          <div class="kicker">
+            <span class="tag warn">Fiksiyadır</span>
+            <span class="tag">Demo dizayn</span>
+            <span class="tag">Media savadlılığı</span>
+          </div>
+
+          <h1>“Roblox oynayan uşaqların valideynləri cərimələnəcək” — Sosial şəbəkələrdə yayılan İDDİA (FİKSİYA NÜMUNƏ)</h1>
+          <div class="meta">Tarix: 15.01.2026 • Bölmə: Cəmiyyət • Müəllif: Redaksiya (Demo)</div>
+
+          <p class="lead">
+            Son günlər bəzi platformalarda Roblox oyununu oynayan uşaqların valideynlərinə “5000 manat cərimə” və “3 ay həbs”
+            kimi iddialar dolaşır. <strong>Bu səhifədəki mətn satira/demodur və real qərar kimi qəbul edilməməlidir.</strong>
+          </p>
+
+          <div class="fakebox">
+            <h2>🔴 Diqqət: Bu, real xəbər deyil</h2>
+            <p>
+              Burada göstərilən “qanun”, “Nazirlər Kabineti qərarı”, “polis öhdəliyi”, “IP ilə izləmə” kimi ifadələr
+              <strong>yalnız nümunə məqsədlidir</strong>. Rəsmi məlumat üçün dövlət qurumlarının rəsmi kanallarına baxın.
+            </p>
+          </div>
+
+          <div class="note">
+            <strong>Xəbərdarlıq (demo):</strong> Sosial şəbəkələrdəki sensasion paylaşımlar tez-tez manipulyativ olur.
+            Qərar və cəza iddiası görən kimi <strong>rəsmi mənbəni</strong> yoxlayın və paylaşmadan əvvəl təsdiqləyin.
+          </div>
+
+          <h2 style="margin:16px 0 8px;">Nümunə “iddia” mətni (satira)</h2>
+          <ul class="bullets">
+            <li>Valideynlərə “5000 manat cərimə” tətbiq ediləcəyi iddia olunur.</li>
+            <li>Təkrar halda “3 ay inzibati həbs” kimi ifadələr dolaşır.</li>
+            <li>“IP ünvanı ilə izləmə” kimi texniki qorxutma elementləri əlavə edilir.</li>
+          </ul>
+
+          <h2 style="margin:16px 0 8px;">Yoxlama siyahısı (faydalı)</h2>
+          <ul class="bullets">
+            <li>Mətnin altında <strong>rəsmi sənəd nömrəsi</strong> və link varmı?</li>
+            <li>Hansı qurumun saytında dərc olunub? Domen etibarlıdırmı?</li>
+            <li>Başlıq həddindən artıq şok edicidirmi? (clickbait əlaməti)</li>
+            <li>Tarix, məkan, mənbə göstərilibmi?</li>
+          </ul>
+
+          <p style="color:var(--muted);margin-top:14px;font-size:13px">
+            Qeyd: Bu səhifə dizayn nümunəsidir. Real xəbərlərlə qarışdırmayın.
+          </p>
+        </div>
+      </article>
+
+      <!-- SIDEBAR -->
+      <aside>
+        <div class="card">
+          <div class="pad">
+            <p class="side-title">Təhlükəsizlik tövsiyələri</p>
+
+            <div class="callout">
+              <strong>Valideyn nəzarəti</strong><br/>
+              Uşağın cihazında məhdudiyyət və yaş filtrləri aktiv edin.
+            </div>
+
+            <div class="callout">
+              <strong>Şübhəli xəbərləri paylaşmayın</strong><br/>
+              Rəsmi təsdiq yoxdursa, yaymayın.
+            </div>
+
+            <div class="callout">
+              <strong>Rəsmi mənbə</strong><br/>
+              Dövlət qurumlarının rəsmi elanlarını yoxlayın.
+            </div>
+
+            <a class="btn" href="#">“Şübhəli xəbər” yoxla</a>
+            <a class="btn secondary" style="margin-left:8px" href="#">Media savadlılığı</a>
+
+            <hr style="border:none;border-top:1px solid var(--line);margin:14px 0" />
+
+            <p style="margin:0;color:var(--muted);font-size:13px">
+              Bu panel də demo məqsədlidir. İstəsəniz loqo, rəng, bölmələr, mətn və foto bloklarını dəyişə bilərəm.
+            </p>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap fineprint">
+    <div>© 2026 XƏBƏR DEMO — Satira/Fiksiya dizayn nümunəsi</div>
+    <div>“Real xəbər deyil” işarəsi: aktiv</div>
+  </div>
+</footer>
+
+</body>
+</html>
